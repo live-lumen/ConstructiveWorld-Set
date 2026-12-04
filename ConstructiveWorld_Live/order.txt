@@ -1013,3 +1013,11 @@ zzphi_e_leaf12.v#R311-85ba13e1
 zzphi_e_leaf13.v#R311-4d77dfc4
 zzphi_e_leaf14.v#R311-56f8ad87
 zzphi_e_leaf15.v#R311-120ff734
+zzphi_e_leaf16.v#R312-fe4b72ad
+zzphi_e_leaf17.v#R312-2ea00564
+zzphi_e_leaf18.v#R312-a3e04081
+zzphi_e_leaf19.v#R312-fa391de1
+zzphi_e_leaf20.v#R312-b2e0139d
+zzphi_e_leaf21.v#R312-d127c5c2
+zzphi_e_leaf22.v#R312-87c0438a
+zzphi_e_leaf23.v#R312-079d513e
