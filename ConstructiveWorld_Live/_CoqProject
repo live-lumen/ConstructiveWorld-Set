@@ -753,6 +753,7 @@ piu_zz_tau_segtree_1024_leaf_e.v
 piu_zz_tau_segtree_1024_leaf_f.v
 piu_zz_tau_segtree_1024_leaf_g.v
 piu_zz_tau_segtree_1024_leaf_h.v
+piu_zz_tau_segtree_1024_merge.v
 planb1_hcage_zerotouch_prescription.v
 planb3_g1_calib.v
 planb3_g1_calib_cert.v
@@ -1021,3 +1022,10 @@ zzphi_e_leaf20.v
 zzphi_e_leaf21.v
 zzphi_e_leaf22.v
 zzphi_e_leaf23.v
+zzphi_e_leaf24.v
+zzphi_e_leaf25.v
+zzphi_e_leaf26.v
+zzphi_e_leaf27.v
+zzphi_e_leaf28.v
+zzphi_e_leaf29.v
+zzphi_e_leaf30.v
