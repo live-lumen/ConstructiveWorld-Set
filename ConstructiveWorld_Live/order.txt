@@ -737,6 +737,14 @@ piu_zz_tau_hb_wave3b.v#R308-7d5c93ff
 piu_zz_tau_hb_wave3c.v#R308-ff4b2922
 piu_zz_tau_hb_wave3d.v#R308-a12e958e
 piu_zz_tau_hb_wave4a.v#R308-4dfb1946
+piu_zz_tau_hb_wave4b.v#R309-65857af1
+piu_zz_tau_hb_wave4c.v#R309-122c6897
+piu_zz_tau_hb_wave4d.v#R309-36e30462
+piu_zz_tau_hb_wave5.v#R309-9863d359
+piu_zz_tau_hb_wave6.v#R309-78e6246d
+piu_zz_tau_hb_wave7.v#R309-185d0b09
+piu_zz_tau_hb_wave8.v#R309-72445483
+piu_zz_tau_segaddsplit.v#R309-ce2f07c1
 piu_zz_tau_segtree_1024_leaf_a.v#R281-99661d98
 piu_zz_tau_segtree_1024_leaf_b.v#R281-82a52332
 piu_zz_tau_segtree_1024_leaf_c.v#R281-3efa3f59
