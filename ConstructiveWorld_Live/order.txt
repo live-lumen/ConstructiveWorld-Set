@@ -730,6 +730,7 @@ piu_zz_tau_enclosure_bank3.v#R297-4560908e
 piu_zz_tau_enclosure_bank4.v#R307-591eeccd
 piu_zz_tau_enclosure_base.v#R251-cd56adcf
 piu_zz_tau_enclosure_head.v#R308-ef700d9b
+piu_zz_tau_enclosure_phi1024_slim.v#R314-4efab581
 piu_zz_tau_hb_wave1.v#R308-316131b4
 piu_zz_tau_hb_wave2.v#R308-e16e6d5b
 piu_zz_tau_hb_wave3a.v#R308-19e164a4
@@ -1029,3 +1030,18 @@ zzphi_e_leaf27.v#R313-80f8f742
 zzphi_e_leaf28.v#R313-4204fe10
 zzphi_e_leaf29.v#R313-0432f360
 zzphi_e_leaf30.v#R313-1bf20d01
+zzphi_e_leaf31.v#R314-4bbc3ba2
+zzphi_e_leaf32.v#R314-942b210c
+zzphi_e_leaf33.v#R314-1164ab09
+zzphi_e_leaf34.v#R314-eb4eb849
+zzphi_e_leaf35.v#R314-5d9a9a9c
+zzphi_e_leaf36.v#R314-63c49a7c
+zzphi_e_leaf37.v#R314-d85a5bd3
+zzphi_e_leaf38.v#R314-742c9ba4
+zzphi_e_leaf39.v#R314-0c73e860
+zzphi_e_leaf40.v#R314-8b01eaa8
+zzphi_e_leaf41.v#R314-9b07ef59
+zzphi_e_leaf42.v#R314-326cf6cb
+zzphi_e_leaf43.v#R314-8974d29a
+zzphi_e_leaf44.v#R314-13211030
+zzphi_e_leaf45.v#R314-f8c5294c

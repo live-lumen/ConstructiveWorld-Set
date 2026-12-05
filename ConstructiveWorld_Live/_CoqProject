@@ -730,6 +730,7 @@ piu_zz_tau_enclosure_bank3.v
 piu_zz_tau_enclosure_bank4.v
 piu_zz_tau_enclosure_base.v
 piu_zz_tau_enclosure_head.v
+piu_zz_tau_enclosure_phi1024_slim.v
 piu_zz_tau_hb_wave1.v
 piu_zz_tau_hb_wave2.v
 piu_zz_tau_hb_wave3a.v
@@ -1029,3 +1030,18 @@ zzphi_e_leaf27.v
 zzphi_e_leaf28.v
 zzphi_e_leaf29.v
 zzphi_e_leaf30.v
+zzphi_e_leaf31.v
+zzphi_e_leaf32.v
+zzphi_e_leaf33.v
+zzphi_e_leaf34.v
+zzphi_e_leaf35.v
+zzphi_e_leaf36.v
+zzphi_e_leaf37.v
+zzphi_e_leaf38.v
+zzphi_e_leaf39.v
+zzphi_e_leaf40.v
+zzphi_e_leaf41.v
+zzphi_e_leaf42.v
+zzphi_e_leaf43.v
+zzphi_e_leaf44.v
+zzphi_e_leaf45.v
